@@ -6,12 +6,12 @@ let apellido = "Trujillo";
 console.log(nombre);
 console.log(apellido);
 
-// nombre = "Valentin"; // Correcto dejarlo comentado, const no se puede reasignar.
+// nombre = "Valentin"; 
 apellido = "Lagunas";
 
 console.log(apellido);
 
-// ================= Objetos de JavaScript =================
+// Objetos de JavaScript 
 const persona = {
     nombre: "Jonathan",
     apellidos: "nombre",
@@ -26,11 +26,11 @@ console.log("===========Fin de objetos============");
 // ================= Funciones de JavaScript =================
 const saludar = nombreParametro => "Hola " + nombreParametro;
 
-// Corrección: Pasamos la propiedad real del objeto sin comillas
+
 const saludo1 = saludar(persona.nombre); 
 console.log(saludo1);
 
-// cambiar el nombre de la variable a 'saludo2' porque 'saludo' ya existía con const
+// cambiar el nombre de la variable a 'saludo2' porque 'saludo' ya existía con el const
 const saludo2 = saludar(persona.apellidos);
 console.log(saludo2);
 console.log("=====Fin de funciones======");

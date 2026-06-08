@@ -1,12 +1,37 @@
+
 <!DOCTYPE html>
-<html lang="en">
-<head>
+<html lang="es">
+  <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Java Script</title>
-</head>
-<body>
-    <h1>JavaScript</h1>
-    <script src="script.js"></script>
-</body>
-</html>
+    <title>Gestor de Estudiantes</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <header>
+      <h1>Gestor de Estudiantes</h1>
+    </header>
+    <main>
+
+      <section id="controles">
+        <button id="btn-Todos">Mostrar todos</button>
+        <button id="btn-Aprobados">Solo aprobados</button>
+        <button id="btn-Reprobados">Solo reprobados</button>
+        <button id="btn-Promedio">Ver promedio general</button>
+      </section>
+
+      <section id="resultado-promedio"></section>
+      <section id="lista-estudiantes"></section>
+      <section id="formulario">
+        <h2>Agregar estudiante</h2>
+        <input type="text" id="input-nombre" placeholder="Nombre del estudiante">
+        <input type="number" id="input-nota" placeholder="Nota (0 - 100)">
+        <button id="btn-agregar">Agregar</button>
+      </section>
+    </main>
+
+    <footer>
+      <p>Clase de JavaScript Moderno</p>
+    </footer>
+    <script src="app.js"></script>
+  </body>
